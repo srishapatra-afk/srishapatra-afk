@@ -7,26 +7,6 @@
 
 I enjoy experimenting with technology, solving problems, and building things that connect computer science with real-world applications.
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Srisha"
-        self.education = "B.Tech Computer Science"
-        self.institution = "VIT Chennai"
-        self.interests = [
-            "Artificial Intelligence",
-            "Data Science",
-            "Backend Development",
-            "Open Source"
-        ]
-        self.current_focus = "Learning, building and contributing"
-
-    def motto(self):
-        return "Stay curious. Keep building. Never stop learning."
-
-me = Developer()
-```
-
 ---
 
 ## 🧠 What I'm Exploring
