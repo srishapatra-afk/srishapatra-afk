@@ -3,7 +3,7 @@
 
 ### Computer Science Student | AI/ML | Data Science | Backend Development
 
-I'm an Integrated B.Tech Computer Science student specialising in Computer Science at **VIT Chennai**.
+I'm a B.Tech Computer Science student at **VIT Chennai**.
 
 I enjoy exploring the intersection of technology, data, and problem-solving, and building projects that turn ideas into practical solutions.
 
